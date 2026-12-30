@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ALL TOKEN & REBAY - LIVE OVERLAY</title><link rel="stylesheet" href="overlay.css">
+</head>
+<body>
+<div class="stage">
+  <div class="card">
+    <div class="eyebrow">◆ LIVE TOKEN AUCTION ◆</div>
+    <div id="itemName" class="item">TOKEN RARE</div>
+    <div id="condition" class="condition">Wajib komentar angka sesuai kelipatan KB.</div>
+    <div class="price">
+      <div class="label">HARGA TERTINGGI</div>
+      <div id="highest" class="amount">—</div>
+      <div id="leader" class="leader">Belum ada penawaran</div>
+    </div>
+    <div class="timer-wrap"><div class="label">SISA WAKTU</div><div id="clock" class="clock">00:00</div></div>
+    <div class="stats"><div><small>OB</small><b id="obView">100</b></div><div><small>KB</small><b id="kbView">10</b></div><div><small>BIN</small><b id="binView">1.000</b></div></div>
+    <div id="status" class="status">MENUNGGU LELANG</div>
+  </div>
+</div>
+<script src="/socket.io/socket.io.js"></script><script src="overlay.js"></script>
+</body></html>
